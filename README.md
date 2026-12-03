@@ -1,4 +1,8 @@
-# DevOps Capstone Template
+# DevOps Capstone Project
+
+**Project name:** devops-capstone-project
+
+This project develops a fully functional **Customer Accounts RESTful microservice** using Agile development, Test-Driven Development (TDD), Continuous Integration, application security, Docker, Kubernetes/OpenShift, and Continuous Delivery with Tekton.
 
 [![License](https://img.shields.io/badge/License-Apache%202.0-blue.svg)](https://opensource.org/licenses/Apache-2.0)
 [![Python 3.9](https://img.shields.io/badge/Python-3.9-green.svg)](https://shields.io/)
